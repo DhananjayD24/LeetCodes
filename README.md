@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/DhananjayD24/LeetCodes/tree/master/0189-rotate-array) |
 | [2295-replace-elements-in-an-array](https://github.com/DhananjayD24/LeetCodes/tree/master/2295-replace-elements-in-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/DhananjayD24/LeetCodes/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
@@ -25,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/DhananjayD24/LeetCodes/tree/master/0189-rotate-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/DhananjayD24/LeetCodes/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Greedy
 |  |
@@ -38,4 +40,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1844-replace-all-digits-with-characters](https://github.com/DhananjayD24/LeetCodes/tree/master/1844-replace-all-digits-with-characters) |
+## Two Pointers
+|  |
+| ------- |
+| [0189-rotate-array](https://github.com/DhananjayD24/LeetCodes/tree/master/0189-rotate-array) |
 <!---LeetCode Topics End-->
