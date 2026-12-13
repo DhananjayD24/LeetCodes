@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0189-rotate-array](https://github.com/DhananjayD24/LeetCodes/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/DhananjayD24/LeetCodes/tree/master/0268-missing-number) |
+| [0994-rotting-oranges](https://github.com/DhananjayD24/LeetCodes/tree/master/0994-rotting-oranges) |
 | [2295-replace-elements-in-an-array](https://github.com/DhananjayD24/LeetCodes/tree/master/2295-replace-elements-in-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/DhananjayD24/LeetCodes/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
@@ -56,4 +57,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/DhananjayD24/LeetCodes/tree/master/0268-missing-number) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0994-rotting-oranges](https://github.com/DhananjayD24/LeetCodes/tree/master/0994-rotting-oranges) |
+## Matrix
+|  |
+| ------- |
+| [0994-rotting-oranges](https://github.com/DhananjayD24/LeetCodes/tree/master/0994-rotting-oranges) |
 <!---LeetCode Topics End-->
