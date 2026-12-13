@@ -13,11 +13,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/DhananjayD24/LeetCodes/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/DhananjayD24/LeetCodes/tree/master/0268-missing-number) |
 | [2295-replace-elements-in-an-array](https://github.com/DhananjayD24/LeetCodes/tree/master/2295-replace-elements-in-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/DhananjayD24/LeetCodes/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/DhananjayD24/LeetCodes/tree/master/0268-missing-number) |
 | [2295-replace-elements-in-an-array](https://github.com/DhananjayD24/LeetCodes/tree/master/2295-replace-elements-in-an-array) |
 ## Simulation
 |  |
@@ -27,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/DhananjayD24/LeetCodes/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/DhananjayD24/LeetCodes/tree/master/0268-missing-number) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/DhananjayD24/LeetCodes/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Greedy
 |  |
@@ -35,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/DhananjayD24/LeetCodes/tree/master/0268-missing-number) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/DhananjayD24/LeetCodes/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## String
 |  |
@@ -44,4 +48,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/DhananjayD24/LeetCodes/tree/master/0189-rotate-array) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/DhananjayD24/LeetCodes/tree/master/0268-missing-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/DhananjayD24/LeetCodes/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
