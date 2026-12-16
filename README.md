@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1992-find-all-groups-of-farmland](https://github.com/DhananjayD24/LeetCodes/tree/master/1992-find-all-groups-of-farmland) |
 | [2295-replace-elements-in-an-array](https://github.com/DhananjayD24/LeetCodes/tree/master/2295-replace-elements-in-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/DhananjayD24/LeetCodes/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/DhananjayD24/LeetCodes/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Hash Table
 |  |
 | ------- |
@@ -83,4 +84,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/DhananjayD24/LeetCodes/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
+## Dynamic Programming
+|  |
+| ------- |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/DhananjayD24/LeetCodes/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 <!---LeetCode Topics End-->
