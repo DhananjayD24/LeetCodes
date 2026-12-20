@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/DhananjayD24/LeetCodes/tree/master/0994-rotting-oranges) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/DhananjayD24/LeetCodes/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/DhananjayD24/LeetCodes/tree/master/1992-find-all-groups-of-farmland) |
+| [2104-sum-of-subarray-ranges](https://github.com/DhananjayD24/LeetCodes/tree/master/2104-sum-of-subarray-ranges) |
 | [2295-replace-elements-in-an-array](https://github.com/DhananjayD24/LeetCodes/tree/master/2295-replace-elements-in-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/DhananjayD24/LeetCodes/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/DhananjayD24/LeetCodes/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -91,4 +92,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/DhananjayD24/LeetCodes/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+## Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/DhananjayD24/LeetCodes/tree/master/2104-sum-of-subarray-ranges) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/DhananjayD24/LeetCodes/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
