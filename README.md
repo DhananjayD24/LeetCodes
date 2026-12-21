@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1844-replace-all-digits-with-characters](https://github.com/DhananjayD24/LeetCodes/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/DhananjayD24/LeetCodes/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/DhananjayD24/LeetCodes/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 ## Two Pointers
 |  |
 | ------- |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/DhananjayD24/LeetCodes/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/DhananjayD24/LeetCodes/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Stack
 |  |
