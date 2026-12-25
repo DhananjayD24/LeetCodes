@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0189-rotate-array](https://github.com/DhananjayD24/LeetCodes/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/DhananjayD24/LeetCodes/tree/master/0268-missing-number) |
+| [0672-bulb-switcher-ii](https://github.com/DhananjayD24/LeetCodes/tree/master/0672-bulb-switcher-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/DhananjayD24/LeetCodes/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Greedy
 |  |
@@ -65,9 +66,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/DhananjayD24/LeetCodes/tree/master/0268-missing-number) |
+| [0672-bulb-switcher-ii](https://github.com/DhananjayD24/LeetCodes/tree/master/0672-bulb-switcher-ii) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/DhananjayD24/LeetCodes/tree/master/0672-bulb-switcher-ii) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/DhananjayD24/LeetCodes/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0994-rotting-oranges](https://github.com/DhananjayD24/LeetCodes/tree/master/0994-rotting-oranges) |
 | [1992-find-all-groups-of-farmland](https://github.com/DhananjayD24/LeetCodes/tree/master/1992-find-all-groups-of-farmland) |
@@ -83,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/DhananjayD24/LeetCodes/tree/master/0672-bulb-switcher-ii) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/DhananjayD24/LeetCodes/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [1992-find-all-groups-of-farmland](https://github.com/DhananjayD24/LeetCodes/tree/master/1992-find-all-groups-of-farmland) |
 ## Binary Tree
