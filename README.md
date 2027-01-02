@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0268-missing-number](https://github.com/DhananjayD24/LeetCodes/tree/master/0268-missing-number) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/DhananjayD24/LeetCodes/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
+| [1796-second-largest-digit-in-a-string](https://github.com/DhananjayD24/LeetCodes/tree/master/1796-second-largest-digit-in-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/DhananjayD24/LeetCodes/tree/master/2295-replace-elements-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/DhananjayD24/LeetCodes/tree/master/3842-toggle-light-bulbs) |
 ## Simulation
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/DhananjayD24/LeetCodes/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/DhananjayD24/LeetCodes/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/DhananjayD24/LeetCodes/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/DhananjayD24/LeetCodes/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
